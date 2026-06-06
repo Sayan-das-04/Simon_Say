@@ -1,39 +1,47 @@
-body{
-    text-align: center;
+body {
+  text-align: center;
 }
 
-.btn    {
-    height: 100px;
-    width: 100px;
-    border: 5px solid black;
-    border-radius: 20%;
-    margin: 2rem;
+.btn {
+  height: 100px;
+  width: 100px;
+  border: 5px solid black;
+  border-radius: 20%;
+  margin: 2rem;
 }
 
-.btn-class  {
-    display: flex;
-    justify-content: center;
+.btn-class {
+  display: flex;
+  justify-content: center;
 }
 
-.red    {
-    background-color: #d95980;;
+.red {
+  background-color: #d95980;
 }
 
 .yellow {
-    background-color:  #f99b45;;
+  background-color: #f99b45;
 }
-.green  {
-    background-color:  #63aac0;;
+.green {
+  background-color: #63aac0;
 }
 
-.blue   {
-    background-color: #819ff9;
+.blue {
+  background-color: #819ff9;
 }
 
 .flash {
-    background-color: aliceblue;
+  background-color: aliceblue;
 }
 
 .userflash {
-    background-color: green;
+  background-color: green;
+}
+
+#start-btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border-radius: 10px;
 }
